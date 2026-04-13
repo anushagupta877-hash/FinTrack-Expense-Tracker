@@ -1,44 +1,53 @@
 # FinTrack – Expense Tracker
 
-A simple command-line expense tracker built using Python.
-This program allows users to record daily expenses and view them later for basic spending analysis.
+A Python-based command-line application to manage and track personal expenses.  
+It stores data using a CSV file and provides basic expense tracking features.
 
-## Features
+---
 
-* Add new expenses
-* View saved expenses
-* Calculate total spending
-* Store expense data in a CSV file
+## 🚀 Features
+- Add a new expense (amount + category)  
+- View all saved expenses  
+- Calculate total spending  
+- Store data permanently using CSV file  
 
-## Technologies
+---
 
-* Python
-* CSV File Handling
-* Git & GitHub
+## 🛠️ Tech Stack
+- Python  
+- CSV File Handling  
+- Command Line Interface (CLI)  
 
-## Project Structure
+---
 
-FinTrack
-│
-├── main.py
-├── expenses.csv
-└── README.md
+## 📂 Project Structure
+FinTrack/  
+├── main.py  
+├── expenses.csv  
+└── README.md  
 
-## Running the Program
+---
 
-Run the following command in the terminal:
+## ⚙️ Functions Used
+- **Add Expense** → Stores user input (amount, category) into CSV file  
+- **View Expenses** → Displays all saved expense records  
+- **Total Spending** → Calculates sum of all expenses  
+- **Menu System** → Provides user-friendly interaction  
+
+---
+
+## ▶️ How to Run
+Run the following command in terminal:
 
 python main.py
 
-Then choose an option from the menu to add or view expenses.
+Then follow the menu options to use the application.
 
-## Future Improvements
+---
 
-* Category-wise expense summary
-* Monthly expense tracking
-* Data visualization using graphs
-
-⭐ Built as a Python project for BTech First Year
-
-
+## 🔮 Future Improvements
+- Add date tracking for each expense  
+- Category-wise expense summary  
+- Graphical data visualization 📊  
+- Export reports feature  
 
